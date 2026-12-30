@@ -1,4 +1,5 @@
 # AspireXRecruiter
+ Deployed live on Vercel: [airecruitx-three.vercel.app](https://airecruitx-three.vercel.app)
 
 **Your shortlist, ready by morning.**
 
