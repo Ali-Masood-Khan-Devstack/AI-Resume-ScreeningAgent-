@@ -1,6 +1,8 @@
 # AspireXRecruiter
  Deployed live on Vercel: [airecruitx-three.vercel.app](https://airecruitx-three.vercel.app)
 
+ [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/ali-masood-khan-devstack/ai-resume-screeningagent-?utm_source=readme&utm_medium=badge)
+
 **Your shortlist, ready by morning.**
 
 AspireXRecruiter is an autonomous AI recruitment and resume-screening platform built with **Next.js 15**, **React 19**, **Google Gemini**, and **Neon Serverless PostgreSQL**. Candidates match their CVs against open roles and complete proctored voice, chat, and live-coding interviews; hiring teams receive consensus-scored shortlists, fact-check discrepancy alerts, and shareable calibration reports.
@@ -138,3 +140,6 @@ npx vercel --prod
 
 - Login pages (`/login/candidate`, `/login/recruiter`) use lightweight client-side demo/session storage (`localStorage`) for rapid evaluation; wire an OAuth/JWT provider (such as Clerk or Auth.js) before enforcing strict multi-tenant access control.
 - Deployed live on Vercel: [airecruitx-three.vercel.app](https://airecruitx-three.vercel.app)
+
+
+
